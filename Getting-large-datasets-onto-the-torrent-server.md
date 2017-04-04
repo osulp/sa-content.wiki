@@ -24,4 +24,5 @@
 * transmission-remote -n 'transmission:transmission' -a /preserve1/transmission/torrents/example.torrent
 
 **Load .torrent file to ScholarsArchive@OSU:**
-* scp bt@lib-bt.library.oregonstate.edu:/preserve1/transmission/torrents/example.torrent ~/Downloads
+* download torrent file: scp bt@lib-bt.library.oregonstate.edu:/preserve1/transmission/torrents/example.torrent ~/Downloads
+* load the file from ~/Downloads to ScholarsArchive@OSU
