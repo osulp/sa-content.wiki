@@ -27,3 +27,7 @@
 **Load .torrent file to ScholarsArchive@OSU:**
 * download torrent file: `scp bt@lib-bt.library.oregonstate.edu:/preserve1/transmission/torrents/example.torrent ~/Downloads`
 * load the file from ~/Downloads to ScholarsArchive@OSU
+
+**Naming and Metadata Conventions:**
+* the readme.txt file should be loaded alongside the torrent file and should also be packaged with the dataset that is being torrented
+* torrent file names should be the last name of the first author and the unique identifier for the repository item (e.g. smith_60849.torrent)
