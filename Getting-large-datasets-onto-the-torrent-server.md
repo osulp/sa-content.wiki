@@ -13,12 +13,12 @@
 
 **Copy file to server:**
 * go to directory of the file you wish to copy to the server
-* scp example.txt bt@lib-bt.library.oregonstate.edu:/preserve1/transmission/data
-* if you are copying a directory, use scp -r exampleDirectory bt@lib-bt.library.oregonstate.edu:/preserve1/transmission/data
+* scp example.txt bt@lib-bt.library.oregonstate.edu:/preserve1/transmission/data/
+* if you are copying a directory, use scp -r exampleDirectory bt@lib-bt.library.oregonstate.edu:/preserve1/transmission/data/
 
 
 **Generate a .torrent file:**
-*  on the logged in server: transmission-create --private -o "/preserve1/transmission/torrents/example.torrent" -c "Windows Server 2008 R2 image" -t "http://lib-bt.library.oregonstate.edu:80/announce.php" "/preserve1/transmission/data/example.txt"
+*  on the logged in server: transmission-create --private -o "/preserve1/transmission/torrents/example.torrent" -c "Example comment here" -t "http://lib-bt.library.oregonstate.edu:80/announce.php" "/preserve1/transmission/data/example.txt"
 
  
 **Register the .torrent file with the torrent tracker (once the torrent file has been created):**
