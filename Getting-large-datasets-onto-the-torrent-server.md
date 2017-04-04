@@ -1,14 +1,15 @@
+# Getting Set Up
 **For New Users/Managers:**
 * create an ssh key (see: https://www.drupal.org/node/1070130)
 * create with no passphrase
 * send ssh key to server admin (josh gum for now)
 
-
+# Login to the Server
 **Login to Torrent Server:**
 * ssh bt@lib-bt.library.oregonstate.edu
 * if this doesn't automatically login to the server, contact admin (josh gum)
 
-*To Load New Content to the Torrent Server:*
+# To Load New Content to the Torrent Server:
 
 **Copy file to server:**
 * go to directory of the file you wish to copy to the server
