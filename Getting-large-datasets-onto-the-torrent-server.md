@@ -1,4 +1,4 @@
-** For New Users/Managers:**
+**For New Users/Managers:**
 * create an ssh key (e.g. via: https://www.drupal.org/node/1070130)
 * create with no passphrase
 * send ssh key to server admin (josh gum for now)
