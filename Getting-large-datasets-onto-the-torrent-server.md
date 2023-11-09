@@ -2,12 +2,12 @@
 **For New Users/Managers:**
 * create an ssh key (see: https://www.drupal.org/node/1070130)
 * create with no passphrase
-* send ssh key to server admin (josh gum for now)
+* send ssh key to server admin (Ryan Ordway)
 
 # Login to the Server
 **Login to Torrent Server:**
 * `ssh bt@lib-bt.library.oregonstate.edu`
-* if this doesn't automatically login to the server, contact admin (ETS Developers)
+* if this doesn't automatically login to the server, contact admin (LIT Developers)
 
 # To Load New Content to the Torrent Server:
 
