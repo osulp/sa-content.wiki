@@ -7,7 +7,7 @@
 # Login to the Server
 **Login to Torrent Server:**
 * `ssh bt@lib-bt.library.oregonstate.edu`
-* if this doesn't automatically login to the server, contact admin (LIT Developers)
+* if this doesn't automatically login to the server, contact admin (Ryan Ordway)
 
 # To Load New Content to the Torrent Server:
 
